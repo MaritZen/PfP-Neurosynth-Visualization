@@ -7,7 +7,7 @@ My code focuses on brain activity relating to fear. It allows the user to view c
 Additionally, a histogram showing the brain activity is provided at the end.
 
 ## Data
-The data used: https://neurosynth.org/analyses/terms/fear/ 
-Notebook file: code.ipynb
+The data used: https://neurosynth.org/analyses/terms/fear/ \
+Notebook file: code.ipynb \
 Python packages used: pandas, matplotlib, numpy, nibabel, & nilearn
 
