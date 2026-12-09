@@ -1,0 +1,6 @@
+Hii Marit,
+Your code looks really good, here are my comments:
+I like that you ask the user what slice they would like to see and that you also give the option to see all slices.
+However, if you choose all and 'no' you get a whole lot of brain images, that might be confusing.
+I like that your code is easy to follow and quite concise
+Well done!!
